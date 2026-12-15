@@ -1,5 +1,5 @@
 {
-  "tested_at": "2026-12-14T07:58:12.081Z",
+  "tested_at": "2026-12-15T05:13:32.364Z",
   "runner": "GitHub Actions",
   "results": [
     {
@@ -8,7 +8,7 @@
       "path": "/products/BTC-USD/ticker",
       "parameters": {},
       "status": "ok",
-      "received_at": "2026-12-14T07:58:11.242Z"
+      "received_at": "2026-12-15T05:13:23.416Z"
     },
     {
       "name": "USDT-USD ticker",
@@ -16,7 +16,7 @@
       "path": "/products/USDT-USD/ticker",
       "parameters": {},
       "status": "ok",
-      "received_at": "2026-12-14T07:58:11.493Z"
+      "received_at": "2026-12-15T05:13:23.633Z"
     },
     {
       "name": "BTC-USD trades",
@@ -26,39 +26,47 @@
         "limit": 5
       },
       "status": "ok",
-      "received_at": "2026-12-14T07:58:11.769Z",
+      "received_at": "2026-12-15T05:13:23.846Z",
       "pagination": "verified"
     }
   ],
   "http_audit": [
     {
       "url": "https://api.exchange.coinbase.com/products/BTC-USD/ticker",
-      "requested_at": 1797235091.1967967,
-      "received_at": 1797235091.2428098,
+      "requested_at": 1797311603.2666554,
+      "received_at": 1797311603.41622,
       "http_status": 200,
       "status": "ok",
       "error": null
     },
     {
       "url": "https://api.exchange.coinbase.com/products/USDT-USD/ticker",
-      "requested_at": 1797235091.4569314,
-      "received_at": 1797235091.4935431,
+      "requested_at": 1797311603.5267608,
+      "received_at": 1797311603.6337042,
       "http_status": 200,
       "status": "ok",
       "error": null
     },
     {
       "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=5",
-      "requested_at": 1797235091.716894,
-      "received_at": 1797235091.769873,
+      "requested_at": 1797311603.7868204,
+      "received_at": 1797311603.846535,
       "http_status": 200,
       "status": "ok",
       "error": null
     },
     {
-      "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=5&after=1185256928",
-      "requested_at": 1797235091.976921,
-      "received_at": 1797235092.0813735,
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=5&after=1186597822",
+      "requested_at": 1797311604.0467792,
+      "received_at": 1797311609.1856213,
+      "http_status": 500,
+      "status": "error",
+      "error": "HTTP 500"
+    },
+    {
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=5&after=1186597822",
+      "requested_at": 1797311611.1859303,
+      "received_at": 1797311612.3646257,
       "http_status": 200,
       "status": "ok",
       "error": null
