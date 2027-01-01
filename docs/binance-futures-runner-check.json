@@ -1,41 +1,41 @@
 {
-  "checked_at": "2026-12-31T18:48:55.576381Z",
+  "checked_at": "2027-01-01T00:40:57.904232Z",
   "official_rest_documentation": "https://developers.binance.com/en/docs/derivatives/usds-margined-futures/general-info",
   "official_rest_base": "https://fapi.binance.com",
   "official_rest": {
     "open_interest": {
       "url": "https://fapi.binance.com/fapi/v1/openInterest?symbol=BTCUSDT",
-      "requested_at": "2026-12-31T18:48:53.883313Z",
-      "http_status": 200,
-      "status": "ok",
-      "error": null
+      "requested_at": "2027-01-01T00:40:56.810028Z",
+      "http_status": 451,
+      "status": "error",
+      "error": "HTTP 451"
     },
     "mark_funding": {
       "url": "https://fapi.binance.com/fapi/v1/premiumIndex?symbol=BTCUSDT",
-      "requested_at": "2026-12-31T18:48:54.511114Z",
-      "http_status": 200,
-      "status": "ok",
-      "error": null
+      "requested_at": "2027-01-01T00:40:57.190238Z",
+      "http_status": 451,
+      "status": "error",
+      "error": "HTTP 451"
     },
     "open_interest_history": {
       "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=BTCUSDT&period=5m&limit=2",
-      "requested_at": "2026-12-31T18:48:54.887191Z",
-      "http_status": 200,
-      "status": "ok",
-      "error": null
+      "requested_at": "2027-01-01T00:40:57.457632Z",
+      "http_status": 451,
+      "status": "error",
+      "error": "HTTP 451"
     }
   },
   "official_archive_documentation": "https://github.com/binance/binance-public-data",
   "official_archive": {
-    "url": "https://data.binance.vision/data/futures/um/daily/metrics/BTCUSDT/BTCUSDT-metrics-2026-12-30.zip",
-    "requested_at": "2026-12-31T18:48:55.276279Z",
-    "http_status": 200,
-    "status": "ok",
-    "error": null,
-    "data_date": "2026-12-30",
+    "url": "https://data.binance.vision/data/futures/um/daily/metrics/BTCUSDT/BTCUSDT-metrics-2026-12-31.zip",
+    "requested_at": "2027-01-01T00:40:57.737196Z",
+    "http_status": 404,
+    "status": "error",
+    "error": "HTTP 404",
+    "data_date": "2026-12-31",
     "usage": "access_check_only_not_used_for_current_snapshot",
     "latency": "daily_historical_archive_not_realtime"
   },
-  "rest_access_resolved": true,
+  "rest_access_resolved": false,
   "collector_policy": "If official REST is unavailable, Binance Futures fields remain null/error. The delayed archive and other exchanges never populate Binance fields."
 }
